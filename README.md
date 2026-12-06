@@ -59,11 +59,3 @@ backend/
    Buka `http://localhost:5173`.
 
 ---
-
-## Akun Demo (Password: `password123`)
-
-| Role | Email | Rekening Vendor | Keterangan |
-| :--- | :--- | :--- | :--- |
-| Calon Pengantin (`customer`) | `customer@lithangs.id` | - | Mengajukan booking, negosiasi, & membayar pengajuan `APPROVED` |
-| Pemilik Venue (`vendor`) | `vendor@lithangs.id` | `BCA • 1234567890` | Pemilik *Grand Ballroom Nusantara* & *Taman Glasshouse Kemang* |
-| Pemilik Venue (`vendor`) | `bali@lithangs.id` | `BNI • 1122334455` | Pemilik *Villa Cliffside Uluwatu* |
