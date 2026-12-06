@@ -1,6 +1,6 @@
 # Lithangs — Wedding Venue Booking, Price Negotiation & Payment App (MVC Architecture)
 
-Aplikasi website pemesanan *wedding venue* dengan fitur negosiasi harga dua arah, persetujuan (*approval*) harga final, autentikasi **JWT** (`customer` & `vendor`), profil rekening vendor, serta **Menu Pembayaran** yang terintegrasi langsung dengan **Mock Payment Gateway**.
+Aplikasi website pemesanan *wedding venue* dengan fitur negosiasi harga dua arah, persetujuan (*approval*) harga final, autentikasi **JWT** (`customer` & `vendor`), profil rekening vendor, serta **Menu Pembayaran** yang terintegrasi langsung dengan [**Mock Payment Gateway**](https://github.com/efriandi125/simulation-payment-testing).
 
 ## Integrasi Mock Payment Gateway
 
@@ -38,7 +38,13 @@ backend/
 
 ## Menjalankan Layanan
 
-1. **Mock Payment Gateway** (pastikan sudah berjalan):
+1. **Mock Payment Gateway** (unduh dan jalankan terlebih dahulu):
+   Clone repository [simulation-payment-testing](https://github.com/efriandi125/simulation-payment-testing):
+   ```bash
+   git clone [https://github.com/efriandi125/simulation-payment-testing.git](https://github.com/efriandi125/simulation-payment-testing.git)
+   cd simulation-payment-testing
+   ```
+   Ikuti panduan instalasi pada repository tersebut hingga layanan berjalan di:
    - Backend API: `http://localhost:8020`
    - Dashboard React: `http://localhost:5030`
 
@@ -57,5 +63,3 @@ backend/
    npm run dev
    ```
    Buka `http://localhost:5173`.
-
----
